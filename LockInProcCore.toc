@@ -1,0 +1,11 @@
+## Interface: 120005
+## Title: LockIn Proc Core
+## Notes: Heroic Strike, Execute, Mortal Strike, and Overpower proc overlays for Midnight
+## Author: Dan
+## Version: 1.1.0
+## SavedVariables: LockInProcCoreDB
+## X-Website: https://www.toxicarmy.com/addons/lockinproccore
+## X-Category: Combat
+## IconTexture: Interface\Icons\Ability_warrior_savageblow
+
+LockInProcCore.lua
